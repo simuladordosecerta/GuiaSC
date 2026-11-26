@@ -176,8 +176,8 @@
 
         .modal-close {
             position: absolute;
-            top: 15px;
-            right: 18px;
+            top: 18px;
+            right: 20px;
             background: transparent;
             border: none;
             color: #94a3b8;
@@ -260,6 +260,252 @@
             box-shadow: 0 6px 20px rgba(2, 132, 199, 0.6);
         }
 
+        /* Estilos exclusivos do Modal Fornecedor/Produtos Premium */
+        .premium-card {
+            background: #0b111e;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 24px;
+        }
+
+        .premium-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            margin-bottom: 18px;
+        }
+
+        .premium-header i {
+            color: #fbbf24;
+            font-size: 1.2rem;
+        }
+
+        .premium-header h3 {
+            color: #ffffff;
+            font-size: 1.15rem;
+            font-weight: 800;
+            letter-spacing: 0.02em;
+            margin: 0;
+        }
+
+        .premium-tagline {
+            text-align: center;
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 0.95rem;
+            margin-bottom: 18px;
+        }
+
+        .premium-box {
+            background: #111827;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 14px;
+            padding: 18px 20px;
+            margin-bottom: 16px;
+        }
+
+        .premium-box .modal-list {
+            margin-bottom: 0;
+            gap: 14px;
+        }
+
+        .premium-box .modal-list li {
+            color: #f1f5f9;
+            font-weight: 500;
+            align-items: center;
+        }
+
+        .premium-box .modal-list li i {
+            color: #0ea5e9;
+            font-size: 1rem;
+            margin-top: 0;
+            width: 20px;
+            text-align: center;
+        }
+
+        .coupon-box {
+            background: rgba(245, 158, 11, 0.08);
+            border: 1px solid rgba(245, 158, 11, 0.28);
+            border-radius: 14px;
+            padding: 16px;
+            text-align: center;
+            margin-bottom: 18px;
+        }
+
+        .coupon-row {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            color: #e2e8f0;
+            font-size: 0.92rem;
+            margin-bottom: 8px;
+        }
+
+        .coupon-badge {
+            background: rgba(245, 158, 11, 0.15);
+            border: 1px solid rgba(245, 158, 11, 0.35);
+            color: #fbbf24;
+            font-weight: 800;
+            padding: 4px 12px;
+            border-radius: 6px;
+            letter-spacing: 0.05em;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .coupon-badge:hover {
+            background: rgba(245, 158, 11, 0.25);
+        }
+
+        .coupon-note {
+            color: #10b981;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .premium-cta {
+            background: #2563eb;
+            box-shadow: 0 4px 18px rgba(37, 99, 235, 0.45);
+            font-weight: 700;
+            font-size: 1rem;
+            padding: 15px;
+            margin-top: 0;
+        }
+
+        .premium-cta:hover {
+            background: #1d4ed8;
+            box-shadow: 0 6px 24px rgba(37, 99, 235, 0.65);
+        }
+
+        .premium-footer {
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            margin-top: 20px;
+            padding-top: 14px;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .btn-close-bottom {
+            background: #1e293b;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            color: #e2e8f0;
+            padding: 8px 18px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .btn-close-bottom:hover {
+            background: #334155;
+            color: #ffffff;
+        }
+
+        /* Estilos do Modal Lista de Produtos */
+        .products-card {
+            background: #0b111e;
+            border: 1px solid rgba(56, 189, 248, 0.25);
+            max-width: 460px;
+            padding: 24px;
+        }
+
+        .products-container {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .product-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            background: #111827;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 14px;
+            padding: 12px 14px;
+            transition: border-color 0.2s, transform 0.2s;
+        }
+
+        .product-item:hover {
+            border-color: rgba(56, 189, 248, 0.45);
+            transform: translateY(-2px);
+        }
+
+        .product-left {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            flex: 1;
+            min-width: 0;
+        }
+
+        .product-name {
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 0.92rem;
+            line-height: 1.3;
+        }
+
+        .product-desc {
+            color: #94a3b8;
+            font-size: 0.8rem;
+            line-height: 1.35;
+        }
+
+        .product-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: #38bdf8;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-decoration: none;
+            margin-top: 2px;
+            width: fit-content;
+        }
+
+        .product-link:hover {
+            text-decoration: underline;
+            color: #7dd3fc;
+        }
+
+        .product-thumb {
+            width: 64px;
+            height: 64px;
+            min-width: 64px;
+            border-radius: 10px;
+            object-fit: cover;
+            background: #1e293b;
+            border: 1px solid rgba(56, 189, 248, 0.25);
+        }
+
+        .product-thumb-placeholder {
+            width: 64px;
+            height: 64px;
+            min-width: 64px;
+            border-radius: 10px;
+            background: #1e293b;
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #38bdf8;
+            font-size: 1.2rem;
+        }
+
+        .products-status {
+            text-align: center;
+            color: #94a3b8;
+            font-size: 0.9rem;
+            padding: 20px 10px;
+        }
+
         /* Rodapé */
         .footer {
             font-size: 0.8rem;
@@ -290,6 +536,13 @@
             <a href="javascript:void(0);" onclick="openModal('supplierModal')" class="link-btn">
                 <i class="fa-solid fa-store left-icon"></i>
                 <span>FORNECEDOR PREMIUM</span>
+                <i class="fa-solid fa-chevron-right right-arrow"></i>
+            </a>
+
+            <!-- Botão com Pop-up (Lista de Produtos) -->
+            <a href="javascript:void(0);" onclick="openProductsModal()" class="link-btn">
+                <i class="fa-solid fa-boxes-stacked left-icon"></i>
+                <span>LISTA DE PRODUTOS</span>
                 <i class="fa-solid fa-chevron-right right-arrow"></i>
             </a>
 
@@ -343,25 +596,63 @@
         </div>
     </div>
 
-    <!-- Janela Pop-up 2: Fornecedor Premium -->
+    <!-- Janela Pop-up 2: Fornecedor / Produtos Premium -->
     <div class="modal-overlay" id="supplierModal" onclick="closeModalOutside(event, 'supplierModal')">
-        <div class="modal-card">
+        <div class="modal-card premium-card">
             <button class="modal-close" onclick="closeModal('supplierModal')"><i class="fa-solid fa-xmark"></i></button>
             
-            <h3 class="modal-title">PROCURANDO UM FORNECEDOR PREMIUM</h3>
-            <p class="modal-text">
+            <div class="premium-header">
+                <i class="fa-solid fa-crown"></i>
+                <h3>PRODUTOS PREMIUM</h3>
+            </div>
+
+            <p class="premium-tagline">
                 Qualidade, confiança e praticidade em um só lugar!
             </p>
             
-            <ul class="modal-list">
-                <li><i class="fa-solid fa-shield-halved"></i> Produtos premium</li>
-                <li><i class="fa-solid fa-circle-check"></i> Fornecedor de confiança</li>
-                <li><i class="fa-solid fa-truck-fast"></i> Envio rápido e discreto</li>
-            </ul>
+            <div class="premium-box">
+                <ul class="modal-list">
+                    <li><i class="fa-solid fa-shield-halved"></i> Produtos premium</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Fornecedor de confiança</li>
+                    <li><i class="fa-solid fa-truck-fast"></i> Envio rápido e discreto</li>
+                </ul>
+            </div>
 
-            <a href="https://kingshape.fit/?ref=SUBSC" target="_blank" class="modal-btn">
+            <div class="coupon-box">
+                <div class="coupon-row">
+                    <span>Use o cupom:</span>
+                    <span class="coupon-badge" onclick="copyCoupon(this)" title="Clique para copiar">SUBSC</span>
+                </div>
+                <div class="coupon-note">desconto de 5% para produtos não promocionais</div>
+            </div>
+
+            <a href="https://kingshape.fit/?ref=SUBSC" target="_blank" class="modal-btn premium-cta">
                 Acesse AQUI
             </a>
+
+            <div class="premium-footer">
+                <button type="button" class="btn-close-bottom" onclick="closeModal('supplierModal')">Fechar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Janela Pop-up: Lista de Produtos -->
+    <div class="modal-overlay" id="productsModal" onclick="closeModalOutside(event, 'productsModal')">
+        <div class="modal-card products-card">
+            <button class="modal-close" onclick="closeModal('productsModal')"><i class="fa-solid fa-xmark"></i></button>
+
+            <div class="premium-header">
+                <i class="fa-solid fa-boxes-stacked" style="color: #38bdf8;"></i>
+                <h3>LISTA DE PRODUTOS</h3>
+            </div>
+
+            <div id="productsListContent" class="products-container">
+                <div class="products-status">Carregando lista de produtos...</div>
+            </div>
+
+            <div class="premium-footer">
+                <button type="button" class="btn-close-bottom" onclick="closeModal('productsModal')">Fechar</button>
+            </div>
         </div>
     </div>
 
@@ -423,8 +714,11 @@
         </div>
     </div>
 
-    <!-- Script para controlar pop-ups e proteção do código -->
+    <!-- Script para controlar pop-ups, lista de produtos e proteção do código -->
     <script>
+        const MATERIAL_URL = 'https://gist.githubusercontent.com/simuladordosecerta/ae4fe7fbcab71e21577448f9a1f02dd2/raw/Material.txt';
+        let productsLoaded = false;
+
         function openModal(modalId) {
             document.getElementById(modalId).classList.add('active');
         }
@@ -438,6 +732,199 @@
             if (event.target === modal) {
                 closeModal(modalId);
             }
+        }
+
+        function openProductsModal() {
+            openModal('productsModal');
+            if (!productsLoaded) {
+                loadProductsList();
+            }
+        }
+
+        function isImageUrl(url) {
+            return /\.(?:png|jpe?g|webp|gif|svg)(?:\?.*)?$/i.test(url) ||
+                   /i\.imgur\.com\//i.test(url) ||
+                   /mlstatic\.com\//i.test(url) ||
+                   /imgur\.com\//i.test(url);
+        }
+
+        function cleanTitle(text) {
+            return text
+                .replace(/^👉\s*/u, '')
+                .replace(/^🔗\s*/u, '')
+                .replace(/^[-*•\d.)]+\s*/, '')
+                .trim();
+        }
+
+        function parseMaterialText(rawText) {
+            const lines = rawText.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+            const items = [];
+            let current = null;
+
+            const pushCurrent = () => {
+                if (!current) return;
+                const hasRealData = current.title || current.imgUrl || current.productUrl;
+                const isStrayUrlOnly = !current.title && (current.productUrl || current.imgUrl);
+                if (hasRealData && !isStrayUrlOnly) {
+                    if (!current.title) current.title = 'Produto';
+                    items.push(current);
+                } else if (isStrayUrlOnly && items.length > 0) {
+                    const prev = items[items.length - 1];
+                    if (current.imgUrl && !prev.imgUrl) prev.imgUrl = current.imgUrl;
+                    if (current.productUrl && !prev.productUrl) prev.productUrl = current.productUrl;
+                }
+                current = null;
+            };
+
+            for (const rawLine of lines) {
+                // Corrige links quebrados tipo "https" em uma linha e "//meli.la/..." na próxima
+                const line = rawLine.replace(/^https$/i, 'https:');
+                const isContinuationSlash = /^\/\//.test(line);
+
+                if (isContinuationSlash && current && current.pendingHttps) {
+                    const fullUrl = 'https:' + line;
+                    if (isImageUrl(fullUrl)) {
+                        current.imgUrl = fullUrl;
+                    } else {
+                        current.productUrl = fullUrl;
+                    }
+                    current.pendingHttps = false;
+                    continue;
+                }
+
+                const startsNewProduct = /^👉/u.test(line);
+                if (startsNewProduct) {
+                    pushCurrent();
+                    current = { title: '', desc: '', imgUrl: '', productUrl: '', pendingHttps: false };
+                } else if (!current) {
+                    current = { title: '', desc: '', imgUrl: '', productUrl: '', pendingHttps: false };
+                }
+
+                // Se a linha for apenas "Produto" ou "Imagem" logo após um item que já tem título e link, assume como marcador de imagem
+                if (/^(produto|imagem|foto)$/i.test(line) && current.title && current.productUrl && !current.imgUrl) {
+                    continue;
+                }
+
+                const urls = line.match(/https?:\/\/[^\s|]+/gi) || [];
+                const textWithoutUrls = line.replace(/https?:\/\/[^\s|]+/gi, '').trim();
+
+                if (line === 'https:' || /^https:?$/i.test(line)) {
+                    current.pendingHttps = true;
+                    continue;
+                }
+
+                for (const u of urls) {
+                    if (isImageUrl(u)) {
+                        current.imgUrl = u;
+                    } else {
+                        current.productUrl = u;
+                    }
+                }
+
+                const cleaned = cleanTitle(textWithoutUrls);
+                if (!cleaned || /^https:?$/i.test(cleaned)) continue;
+
+                if (!current.title) {
+                    current.title = cleaned;
+                } else if (!current.desc) {
+                    current.desc = cleaned;
+                } else {
+                    current.desc += ' • ' + cleaned;
+                }
+            }
+
+            pushCurrent();
+            return items;
+        }
+
+        async function loadProductsList() {
+            const container = document.getElementById('productsListContent');
+            container.innerHTML = '<div class="products-status"><i class="fa-solid fa-spinner fa-spin"></i> Carregando lista de produtos...</div>';
+
+            try {
+                const response = await fetch(MATERIAL_URL, { cache: 'no-store' });
+                if (!response.ok) throw new Error('Falha ao carregar o arquivo');
+                const text = await response.text();
+                const products = parseMaterialText(text);
+
+                if (!products.length) {
+                    container.innerHTML = '<div class="products-status">Nenhum produto encontrado na lista.</div>';
+                    return;
+                }
+
+                container.innerHTML = '';
+                products.forEach(prod => {
+                    const card = document.createElement('div');
+                    card.className = 'product-item';
+
+                    const left = document.createElement('div');
+                    left.className = 'product-left';
+
+                    const titleEl = document.createElement('div');
+                    titleEl.className = 'product-name';
+                    titleEl.textContent = prod.title;
+                    left.appendChild(titleEl);
+
+                    if (prod.desc) {
+                        const descEl = document.createElement('div');
+                        descEl.className = 'product-desc';
+                        descEl.textContent = prod.desc;
+                        left.appendChild(descEl);
+                    }
+
+                    if (prod.productUrl) {
+                        const linkEl = document.createElement('a');
+                        linkEl.className = 'product-link';
+                        linkEl.href = prod.productUrl;
+                        linkEl.target = '_blank';
+                        linkEl.rel = 'noopener noreferrer';
+                        linkEl.innerHTML = '<i class="fa-solid fa-up-right-from-square"></i> Ver produto';
+                        left.appendChild(linkEl);
+                    }
+
+                    card.appendChild(left);
+
+                    if (prod.imgUrl) {
+                        const img = document.createElement('img');
+                        img.className = 'product-thumb';
+                        img.src = prod.imgUrl;
+                        img.alt = prod.title;
+                        img.loading = 'lazy';
+                        img.onerror = function () {
+                            const fallback = document.createElement('div');
+                            fallback.className = 'product-thumb-placeholder';
+                            fallback.innerHTML = '<i class="fa-solid fa-box-open"></i>';
+                            this.replaceWith(fallback);
+                        };
+                        card.appendChild(img);
+                    } else {
+                        const placeholder = document.createElement('div');
+                        placeholder.className = 'product-thumb-placeholder';
+                        placeholder.innerHTML = '<i class="fa-solid fa-box-open"></i>';
+                        card.appendChild(placeholder);
+                    }
+
+                    container.appendChild(card);
+                });
+
+                productsLoaded = true;
+            } catch (err) {
+                container.innerHTML = `
+                    <div class="products-status">
+                        Não foi possível carregar a lista automaticamente.<br>
+                        <a href="${MATERIAL_URL}" target="_blank" style="color:#38bdf8;text-decoration:underline;display:inline-block;margin-top:8px;">Abrir Material.txt</a>
+                    </div>
+                `;
+            }
+        }
+
+        function copyCoupon(el) {
+            navigator.clipboard.writeText('SUBSC');
+            const originalText = el.innerText;
+            el.innerText = 'COPIADO!';
+            setTimeout(() => {
+                el.innerText = originalText;
+            }, 1500);
         }
 
         // Proteção contra visualização do código-fonte e inspeção
